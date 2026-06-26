@@ -16,8 +16,6 @@ venv/
 # OS
 .DS_Store
 
-# Docker
-.dockerignore
 
 # Start scripts
 start_backend.sh
