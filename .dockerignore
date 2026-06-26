@@ -1,0 +1,13 @@
+.venv
+.git
+.gitignore
+.DS_Store
+__pycache__
+*.pyc
+*.pyo
+.env
+*.log
+data
+start_backend.sh
+start_frontend.sh
+README.md
