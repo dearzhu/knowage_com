@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Env
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+
+# Docker
+.dockerignore
+
+# Start scripts
+start_backend.sh
+start_frontend.sh
+
+# Data (PDFs are not needed in repo)
+data/
